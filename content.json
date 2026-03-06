@@ -1,0 +1,46 @@
+{
+  "business_name": "NCH Tax & Wealth Advisors",
+  "tagline": "Tax, Accounting, Financial Planning and Wealth Management",
+  "phone": "(800) 748-4159",
+  "fax": "(714) 871-8144",
+  "email": "info@nchwealth.com",
+  "address": "1661 E Chapman Ave, #2A",
+  "city_state_zip": "Fullerton, CA 92831",
+  "hours": null,
+  "description": "Located in Fullerton, California, NCH Tax & Wealth Advisors, Inc. is a full-service CPA firm offering Tax, Accounting, Financial Planning and Wealth Management. We offer a broad range of services for business owners, executives and independent professionals. Our rates are affordable. We are experienced and we're friendly. Please call us for a free initial consultation.",
+  "services": [
+    "Tax Preparation & Planning",
+    "Accounting & Bookkeeping",
+    "Financial Planning",
+    "Wealth Management",
+    "IRS Problem Resolution",
+    "Estates & Trusts",
+    "Business Formation",
+    "Real Estate & Business Sales"
+  ],
+  "target_clients": "business owners, executives and independent professionals",
+  "founder": "Nick Hodges",
+  "about_text": "Our services encompass nearly every aspect of financial life. We are experienced in all matters of accounting and taxation, IRS problem resolution, estates and trusts, business formation, financial planning and investment, bookkeeping, real estate and business sales. We are committed to high standards, responsive service and a specialized staff.",
+  "client_resources": ["Client Portal", "Client Payment Center"],
+  "affiliations": ["AICPA", "BDO Alliance USA", "CalCPA"],
+  "securities_disclosure": "INDEPENDENT CONTRACTOR OF MONEY CONCEPTS INTERNATIONAL, INC. All Securities through Money Concepts Capital Corp. Member FINRA/SIPC. 11440 N Jog Rd., Palm Beach Gardens, FL 33418. Tel: (561) 472-2000. NCH Wealth Advisors and Money Concepts are not affiliated.",
+  "finra_brokercheck": true,
+  "testimonials": [],
+  "team_members": [],
+  "social_links": {},
+  "brand_colors": {
+    "primary": "#2c5f8a",
+    "secondary": "#679b08"
+  },
+  "images_downloaded": [
+    "assets/images/logo.webp",
+    "assets/images/hero.webp",
+    "assets/images/service-accounting.webp",
+    "assets/images/service-planning.webp",
+    "assets/images/aicpa-logo.webp",
+    "assets/images/bdo-alliance.webp",
+    "assets/images/calcpa-member.webp"
+  ],
+  "original_site": "http://nchwealth.com/",
+  "scraping_notes": "Original site currently shows 'Coming Soon' (cPanel placeholder). Content extracted from Wayback Machine snapshot (20260118035106). Subpages (about, services, nick-hodges bio) were not archived. All content is from the homepage only."
+}
